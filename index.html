@@ -565,7 +565,7 @@ function openCase(p){
   ${p.proof?`<div class="proof">${p.proof.map(x=>`<button data-lb="${x}" data-set="${p.id}-proof" class="rv" data-cursor>${img(x,'Account screenshot')}</button>`).join('')}</div>`:''}
    ${(p.brands||[]).map((b,k)=>`<div class="pb"><div class="hd2 rv"><div><h3><small>Brand example design ${String(k+1).padStart(2,'0')}</small>${esc(b.name)}</h3><p>${esc(b.d)}</p></div><div class="ar2"><button data-sl="-1" aria-label="Previous">←</button><span data-cnt>1 / ${b.items.length}</span><button data-sl="1" aria-label="Next">→</button></div></div><div class="sl">${b.items.map(x=>`<button data-lb="${x}" data-set="${p.id}-${k}" data-cursor><img src="${x}" alt="${esc(b.name)}" loading="lazy"></button>`).join('')}</div></div>`).join('')}
  ${p.sections.map((s,k)=>s.layout==='igphone'&&p.groups?'':section(s,k,p.id)).join('')}
-  ${p.id==='aphlora'?`<p class="lbl" style="margin-top:32px">${esc(C.site.updated)}. Meta figures cover 12 months of 2025.</p>`:''}
+  ${p.id==='aphlora'?`<p class="lbl" style="margin-top:32px">${esc(C.site.updated)}. Meta figures cover 1 Jan – 27 Nov 2026.</p>`:''}
  </div></section>
  <a class="nx" href="#${nx.id}"><span>Next project${C.branding.includes(nx)?' · Branding':''}</span><b>${esc(nx.title)} →</b></a>`);
 }
